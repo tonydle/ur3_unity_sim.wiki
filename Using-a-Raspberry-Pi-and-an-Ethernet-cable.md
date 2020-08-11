@@ -17,6 +17,7 @@ You will need:
 3. **Insert** the micro SD card into your PC with the card reader
 4. **Select the downloaded image** and the correct **drive** by looking at the storage size
 5. Click **Flash** and wait for it to complete
+![balenaEtcher](img/balenaEtcher.jpg)
 6. **Remove** the micro SD card from your PC and **insert** it into the Raspberry Pi
 #### ⚠️ DO NOT TURN ON THE RASPBERRY PI YET ⚠️
 
