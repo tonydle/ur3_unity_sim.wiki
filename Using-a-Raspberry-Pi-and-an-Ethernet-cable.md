@@ -1,6 +1,11 @@
 Using a Raspberry Pi and an Ethernet cable is currently our recommended way of setting up a ROS Network for the UR3 Unity Simulation. It provides a low latency network condition (< 1ms), which helps with performance and also does not take up space on your machine.
 
-# 1. Requirements
+##### Contents
+1. [Requirements](#requirements)  
+2. [Installation](#installation)
+3. [Using UR3Sim](#using)
+
+# 1. Requirements<a name="requirements"/>
 You will need:
 * 1x Raspberry Pi 4 or Raspberry Pi 3B+
 * 1x USB-C or micro-USB charging cable for the Pi 4 / 3B+ respectively
@@ -9,7 +14,7 @@ You will need:
 * (Optional) 1x SD Card reader - if your computer does not have a micro SD card slot
 * (Optional) 1x Ethernet-to-USB adapter - if your computer does not have an Ethernet port
 
-# 2. Installation
+# 2. Installation<a name="installation"/>
 
 ## 2.1 Installing a custom Ubuntu image onto the Raspberry Pi
 1. Download our [Ubuntu image](https://shorturl.at/dhxzM) for the Raspberry Pi. It comes with pre-installed ROS Kinetic, as well as the required package (file_server from ROS#)
@@ -102,14 +107,14 @@ export ROS_HOSTNAME=192.168.x.y
 
 #### Your setup is now complete 🎉
 
-
-# 3. Using UR3Sim
+# 3. Using UR3Sim<a name="using"/>
 ## 3.1 Getting the latest version of UR3Sim
 1. Make sure you grab the latest UR3Sim zip from our [Releases page](https://github.com/tonydle/ur3_unity_sim/releases)
     - Sometimes Google Chrome will say that the file is not "commonly downloaded and is potentially dangerous". Please ignore that and select to **Keep** the file, it is not dangerous (trust me)
     - The release was built for Windows 10 and should work on all Windows PC. You can also try to build it from source from the Unity editor.
 2. Unzip and open **UR3Sim.exe**
     - You can resize the window
+![ur3sim_menu](img/ur3sim_menu.jpg)
 
 ## 3.2 Launching the ROS Network and ROS#
 1. Open a **Command Prompt** by searching for "cmd.exe" on Windows
@@ -120,16 +125,28 @@ export ROS_HOSTNAME=192.168.x.y
 ```
 roslaunch file_server ros_sharp_communication.launch
 ```
+![rossharp_launch](img/rossharp_launch.jpg)
 
 ## 3.3 Connect UR3Sim to the ROS Network
 1. With **UR3Sim.exe** opened, go to the **OPTIONS** menu
 2. Enter the **Raspberry Pi's IP Address**
+
+![ur3sim_option](img/ur3sim_option.jpg)
+
 3. Click **BACK** and then **START** to begin the simulation!
 
 On the Raspberry Pi terminal, you should now see that a new client has connected.
+
+![rossharp_client](img/rossharp_client.jpg)
 
 You can also open another **Command Prompt** window, login to the Raspberry Pi and then use
 ```
 rostopic list
 ```
 to see the topics available.
+
+![rossharp_topics](img/rossharp_topics.jpg)
+
+🥳 **Welcome to UR3Sim!** 🥳
+
+![ur3sim_running](img/ur3sim_running.jpg)
