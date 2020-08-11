@@ -1,3 +1,5 @@
+![raspberry_pi_with_ethernet](img/raspberry_pi_with_ethernet.jpg)
+
 Using a Raspberry Pi and an Ethernet cable is currently our recommended way of setting up a ROS Network for the UR3 Unity Simulation. It provides a low latency network condition (< 1ms), which helps with performance and also does not take up space on your machine.
 
 ##### Contents
