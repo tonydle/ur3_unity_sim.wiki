@@ -84,7 +84,7 @@ We will perform a quick check to see if this is true.
 **The first address is what the Raspberry Pi was allocated to**, and should be under the format `192.168.x.y`. You can perform the ping check above with another Command Prompt from the Windows PC to double check.
 
 ### 2.4.2 Configuring the ROS Network
-#### If your Raspberry Pi's IP Address is 192.168.2.2, you don't have to do this part. Your installation is now complete 🎉
+#### If your Raspberry Pi's IP Address is 192.168.2.2, you don't have to do this part. Your setup is now complete 🎉
 #### If your Pi's IP Address is anything other than 192.168.2.2, please follow the next steps:
 1. Log in to the Raspberry Pi with its new Ethernet IP Address
     1. Open a **Command Prompt** by searching for "cmd.exe" on Windows
@@ -100,4 +100,36 @@ export ROS_HOSTNAME=192.168.x.y
 5. Enter `sudo reboot now` to **restart the Raspberry Pi**
     - You may need to re-enter the password `ubuntu`
 
-#### Your installation is now complete 🎉
+#### Your setup is now complete 🎉
+
+
+# 3. Using UR3Sim
+## 3.1 Getting the latest version of UR3Sim
+1. Make sure you grab the latest UR3Sim zip from our [Releases page](https://github.com/tonydle/ur3_unity_sim/releases)
+    - Sometimes Google Chrome will say that the file is not "commonly downloaded and is potentially dangerous". Please ignore that and select to **Keep** the file, it is not dangerous (trust me)
+    - The release was built for Windows 10 and should work on all Windows PC. You can also try to build it from source from the Unity editor.
+2. Unzip and open **UR3Sim.exe**
+    - You can resize the window
+
+## 3.2 Launching the ROS Network and ROS#
+1. Open a **Command Prompt** by searching for "cmd.exe" on Windows
+2. **Log in to the Raspberry Pi** by entering `ssh ubuntu@192.168.x.y` with the password `ubuntu`
+        - Replace 192.168.x.y with your Raspberry Pi's IP Address
+        - If this is your first time logging in, you will need to answer `yes` before entering the password
+3. Once you are in, launch the ROS Network and the required ROS# (file_server) package
+```
+roslaunch file_server ros_sharp_communication.launch
+```
+
+## 3.3 Connect UR3Sim to the ROS Network
+1. With **UR3Sim.exe** opened, go to the **OPTIONS** menu
+2. Enter the **Raspberry Pi's IP Address**
+3. Click **BACK** and then **START** to begin the simulation!
+
+On the Raspberry Pi terminal, you should now see that a new client has connected.
+
+You can also open another **Command Prompt** window, login to the Raspberry Pi and then use
+```
+rostopic list
+```
+to see the topics available.
