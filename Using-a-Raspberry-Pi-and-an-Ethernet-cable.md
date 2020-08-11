@@ -12,14 +12,14 @@ You will need:
 * 1x Raspberry Pi 4 or Raspberry Pi 3B+
 * 1x USB-C or micro-USB charging cable for the Pi 4 / 3B+ respectively
 * 1x Ethernet cable (CAT6)
-* 1x Micro SD Card with at least 8GB of memory
+* 1x Micro SD Card with at least 16GB of memory
 * (Optional) 1x SD Card reader - if your computer does not have a micro SD card slot
 * (Optional) 1x Ethernet-to-USB adapter - if your computer does not have an Ethernet port
 
 # 2. Installation<a name="installation"/>
 
 ## 2.1 Installing a custom Ubuntu image onto the Raspberry Pi
-1. Download our [Ubuntu image](https://shorturl.at/dhxzM) for the Raspberry Pi. It comes with pre-installed ROS Kinetic, as well as the required package (file_server from ROS#)
+1. Download our [Ubuntu image](https://shorturl.at/fjkrz) for the Raspberry Pi. It comes with pre-installed ROS Kinetic, as well as the required package (file_server from ROS#)
 2. Download an SD card image flasher. In the following steps we will be using [balenaEtcher](https://www.balena.io/etcher/)
 3. **Insert** the micro SD card into your PC with the card reader
 4. **Select the downloaded image** and the correct **drive** by looking at the storage size
