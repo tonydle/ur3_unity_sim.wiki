@@ -24,23 +24,30 @@ You will need:
 ## 2.2 Configuring the Windows PC's Ethernet IP Address
 1. Go to Control Panel's "Network Connections" by **searching** for **"View network connections"**
     - Alternatively, you can go to Control Panel -> Network and Internet -> Network and Sharing Centre -> Change adapter settings (left menu)
+![ethernet_properties](img/ethernet_properties.jpg)
 4. Right-click on **Ethernet** -> Properties -> Internet Protocol Version 4 (TCP/IPv4) -> Properties
+![ethernet_ipv4](img/ethernet_ipv4.jpg)
 5. Tick **"Use the following IP address"** and choose an IP address that is 192.168.x.1, where x is 0-255
     - For this example we are using **192.168.2.1**
 6. Put in **255.255.255.0** for the **Subnet mask**
 7. **Leave the other fields empty**. Click "OK" and close all Windows
+![ethernet_windows_ip](img/ethernet_windows_ip.jpg)
 
 ## 2.3 Installing a DHCP server on the Windows PC
 1. Download the latest version of [DHCP Server for Windows](https://www.dhcpserver.de/cms/download/)
 2. Unzip and run **dhcpwiz.exe**
 3. Click Next -> **Choose "Ethernet"** -> Next -> Next
+![dhcpwiz_ethernet](img/dhcpwiz_ethernet.jpg)
 4. In "Configuring DHCP for Interface" / Configuration / IP-Pool, **enter the IP Address** you chose (192.168.2.1)
 5. Choose **"1 Year"** for the Lease Time. Then click Next
+![dhcpwiz_ip](img/dhcpwiz_ip.jpg)
 6. Click on **"Write INI file"**. Then click Next and Finish
 7. A **dhcpsrv.ini** file should now have appeared, open it. Then edit the **IPBIND_1** value into the address you chose (192.168.2.1)
+![dhcpsrv_ini](img/dhcpsrv_ini.jpg)
 8. Run **dhcpsrv.exe**
 7. Click **Admin** -> **Configure** Firewall exceptions
 8. Click **Install**, then **Start** to start the DHCP server
+![dhcpsrv](img/dhcpsrv.jpg)
 
 #### CONNECT THE ETHERNET CABLE BETWEEN THE RASPBERRY PI AND THE WINDOWS PC 🔌
 #### POWER ON THE RASPBERRY PI 🔋
@@ -61,7 +68,7 @@ We will perform a quick check to see if this is true.
 2. Enter `ping 192.168.x.2`, replacing x with what you chose
     - In this tutorial we are using `ping 192.168.2.2`
 #### If the Raspberry Pi responds like the image below, then go straight to the ROS Network setup steps
-
+![ping_pi](img/ping_pi.jpg)
 #### If that is not the case, then please do the following steps:
 1. Connect to the **Raspberry Pi's Wifi** (ubiquityrobotXXXX) with password: `robotseverywhere`
 2. Open a **Command Prompt** by searching for "cmd.exe" on Windows
