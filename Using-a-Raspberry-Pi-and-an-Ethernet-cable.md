@@ -37,13 +37,19 @@ You will need:
 1. Download the latest version of [DHCP Server for Windows](https://www.dhcpserver.de/cms/download/)
 2. Unzip and run **dhcpwiz.exe**
 3. Click Next -> **Choose "Ethernet"** -> Next -> Next
+
 ![dhcpwiz_ethernet](img/dhcpwiz_ethernet.jpg)
+
 4. In "Configuring DHCP for Interface" / Configuration / IP-Pool, **enter the IP Address** you chose (192.168.2.1)
 5. Choose **"1 Year"** for the Lease Time. Then click Next
+
 ![dhcpwiz_ip](img/dhcpwiz_ip.jpg)
+
 6. Click on **"Write INI file"**. Then click Next and Finish
 7. A **dhcpsrv.ini** file should now have appeared, open it. Then edit the **IPBIND_1** value into the address you chose (192.168.2.1)
+
 ![dhcpsrv_ini](img/dhcpsrv_ini.jpg)
+
 8. Run **dhcpsrv.exe**
 7. Click **Admin** -> **Configure** Firewall exceptions
 8. Click **Install**, then **Start** to start the DHCP server
