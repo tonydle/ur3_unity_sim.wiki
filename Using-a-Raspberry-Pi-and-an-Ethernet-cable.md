@@ -20,6 +20,7 @@ You will need:
 
 ## 2.1 Installing a custom Ubuntu image onto the Raspberry Pi
 1. Download our [Ubuntu image](https://shorturl.at/fjkrz) for the Raspberry Pi. It comes with pre-installed ROS Kinetic, as well as the required package (file_server from ROS#)
+    - Our image is based on Ubiquity Robotics' Raspberry Pi image. You can also download that image [here](https://downloads.ubiquityrobotics.com/pi.html) and manually install ROS#.
 2. Download an SD card image flasher. In the following steps we will be using [balenaEtcher](https://www.balena.io/etcher/)
 3. **Insert** the micro SD card into your PC with the card reader
 4. **Select the downloaded image** and the correct **drive** by looking at the storage size
