@@ -13,6 +13,7 @@ install [ROS Kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) (Ubuntu 1
 or [ROS Melodic](http://wiki.ros.org/melodic/Installation/Ubuntu) (Ubuntu 18.04)
 
 # 2. Installing ROS# (file_server)<a name="rossharp"/>
+**On your Ubuntu machine**
 1. Open a **Terminal** with **Ctrl+Alt+T**
 2. **Clone** the repository to your Home directory
 ```
