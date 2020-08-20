@@ -16,9 +16,20 @@ You will need:
 3. Unzip to Workstation 1.0.1
 #### ⚠️ It will expand to a 10 GB folder, make sure you have enough disk space ⚠️
 4. Open Oracle VM VirtualBox, click on **Add** then select **Workstation 1.0.1.vbox**
+
+![vm_start](img/vm_start.jpg)
+
 5. Click **Start** to start the VM, an error message will likely show up. Choose "Change Network Settings"
+
+![vm_error](img/vm_error.jpg)
+
 6. Choose Attached to: "Bridged Adapter", and hit OK
+
+![vm_bridged](img/vm_bridged.jpg)
+
 7. Wait for the Ubuntu VM to boot
+
+![vm_on](img/vm_on.jpg)
 
 # 3. Installing the required ROS# package and using UR3Sim<a name="using"/>
 With the VM up and running, your Windows PC will see it as a local Ubuntu machine on the network. Please continue with our guide on how to install the required ROS# package and connect UR3Sim to the network.
