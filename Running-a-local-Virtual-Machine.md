@@ -1,4 +1,4 @@
-This guide will show you how to set up a local Virtual Machine (VM) with ROS pre-installed. Once you have a local VM up and running, you can treat it as an Ubuntu machine on your local network. Then follow our guide on how to install our required ROS# package and connect UR3Sim to the network.
+This guide will show you how to set up a local Virtual Machine (VM) with ROS pre-installed. Once you have a local VM up and running, you can treat it as an Ubuntu machine on your local network. Then follow our guide on [how to install our required ROS# package and connect UR3Sim to the network](https://github.com/tonydle/ur3_unity_sim/wiki/Installing-ROS%23-on-a-local-Ubuntu-machine-and-connect-UR3Sim)
 
 ##### Contents
 1. [Requirements](#requirements)
@@ -32,4 +32,4 @@ You will need:
 ![vm_on](img/vm_on.jpg)
 
 # 3. Installing the required ROS# package and using UR3Sim<a name="using"/>
-With the VM up and running, your Windows PC will see it as a local Ubuntu machine on the network. Please continue with our guide on how to install the required ROS# package and connect UR3Sim to the network.
+With the VM up and running, your Windows PC will see it as a local Ubuntu machine on the network. Please continue with our guide on [how to install the required ROS# package and connect UR3Sim to the network](https://github.com/tonydle/ur3_unity_sim/wiki/Installing-ROS%23-on-a-local-Ubuntu-machine-and-connect-UR3Sim)
